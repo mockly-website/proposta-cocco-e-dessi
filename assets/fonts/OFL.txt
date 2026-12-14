@@ -1,0 +1,4 @@
+League Gothic — Copyright The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+Newsreader — Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
+Entrambi i font sono distribuiti con la SIL Open Font License 1.1: https://openfontlicense.org
+File woff2 (sottoinsieme latino) presi da Fontsource, 12/12/2026.

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Cocco &amp; Dessì · Ristorante e pizzeria a Oristano (bozza Mockly)</title>
+  <meta name="description" content="Bozza non ufficiale di sito per Cocco & Dessì, ristorante e pizzeria nel centro storico di Oristano dal 1925: la carta da sfogliare.">
+  <meta name="theme-color" content="#170C45">
+  <link rel="preload" href="assets/fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <!-- Duotone e ritagli per le foto vere (nessun file in più) -->
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="duo-zaff" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
+        <feComponentTransfer><feFuncR type="table" tableValues=".09 1"/><feFuncG type="table" tableValues=".05 .72"/><feFuncB type="table" tableValues=".27 .01"/></feComponentTransfer>
+      </filter>
+      <filter id="duo-lilla" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
+        <feComponentTransfer><feFuncR type="table" tableValues=".11 .86"/><feFuncG type="table" tableValues=".06 .82"/><feFuncB type="table" tableValues=".36 .98"/></feComponentTransfer>
+      </filter>
+      <filter id="duo-rosso" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
+        <feComponentTransfer><feFuncR type="table" tableValues=".55 .98"/><feFuncG type="table" tableValues=".04 .93"/><feFuncB type="table" tableValues=".08 .85"/></feComponentTransfer>
+      </filter>
+      <clipPath id="clip-archi" clipPathUnits="objectBoundingBox">
+        <path d="M.02 .86V.4C.02 .16 .12 .02 .255 .02S.49 .16 .49 .4V.86Z M.51 .86V.4C.51 .16 .61 .02 .745 .02S.98 .16 .98 .4V.86Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <div class="deck" id="deck">
+    <div class="stage" id="stage" data-chapter="cover">
+
+      <header class="topbar">
+        <p class="draft-strip">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di Cocco &amp; Dessì</p>
+        <div class="brandrow">
+          <a class="brand" href="#cover"><img src="assets/img/logo.webp" width="360" height="157" alt="Cocco &amp; Dessì, torna alla copertina"></a>
+          <p class="counter" id="counter" aria-hidden="true"></p>
+          <a class="btn btn--book" href="tel:+390783252648">Prenota<span class="btn-long"> · 0783 252648</span></a>
+        </div>
+      </header>
+
+      <main class="table" id="main">
+        <div class="table-word" id="table-word" aria-hidden="true"></div>
+        <div class="book" id="book" hidden></div>
+
+        <!-- SORGENTE: tutto il testo vero, scritto una volta. Senza JS (o con schermo basso) si legge così, a fogli. -->
+        <div class="source" id="source">
+
+          <article class="sheet sheet--cover" id="cover" data-theme="viola" data-chapter="cover" data-label="Copertina">
+            <p class="cv-top"><span>Ristorante e pizzeria</span><span>Oristano</span></p>
+            <h1 class="cv-title" aria-label="Cocco &amp; Dessì">
+              <span class="cv-w cv-w1" aria-hidden="true">Cocco</span>
+              <span class="cv-amp" aria-hidden="true">&amp;</span>
+              <span class="cv-w cv-w2" aria-hidden="true">Dessì</span>
+            </h1>
+            <div class="cv-foot">
+              <p class="cv-year">Dal 1925, nel centro storico<br>Via Tirso 31</p>
+              <p class="cv-hint"><span>Scorri per sfogliare</span><i aria-hidden="true"></i></p>
+            </div>
+          </article>
+
+          <article class="sheet sheet--indice" id="indice" data-theme="lilla" data-chapter="intro" data-label="Indice">
+            <h2 class="ix-t">Indice</h2>
+            <ol class="ix-list" data-ix>
+              <li><a href="#storia">Il ristorante</a></li>
+              <li><a href="#cucina">La cucina</a></li>
+              <li><a href="#pizze">Le pizze</a></li>
+              <li><a href="#vini">I vini</a></li>
+              <li><a href="#dove">Dove siamo</a></li>
+            </ol>
+            <p class="ix-note">Scorrete per sfogliare, oppure toccate un capitolo.</p>
+          </article>
+
+          <article class="sheet sheet--sempre" data-theme="zaff" data-chapter="intro" data-label="Sempre aperti">
+            <p class="sp-num" aria-hidden="true"><span>7</span><i>su</i><span>7</span></p>
+            <h2 class="sp-t">Sempre aperti</h2>
+            <p class="sp-p">A pranzo e a cena, sette giorni su sette, dodici mesi l'anno.</p>
+            <a class="btn btn--ink sp-tel" href="tel:+390783252648">Prenota · 0783 252648</a>
+          </article>
+
+          <article class="sheet sheet--anno" id="storia" data-theme="viola" data-chapter="storia" data-label="Il ristorante">
+            <p class="y-num" aria-hidden="true">1925</p>
+            <figure class="y-fig">
+              <img src="assets/img/fondatori-1000.webp" width="1000" height="683" loading="lazy" alt="Ritratto d'epoca dei due fondatori affiancati, Cocco a sinistra e Dessì a destra">
+              <figcaption>Cocco e Dessì nel venticinquesimo anno di società, 1950</figcaption>
+            </figure>
+          </article>
+
+          <section class="flow sheet" data-theme="carta" data-chapter="storia" data-label="Il ristorante" data-flow="testo">
+            <div class="pg-head"><span class="pg-lab">Il ristorante</span></div>
+            <div class="pg-body">
+              <div class="grp">
+                <h2 class="grp-t">Dal 1925</h2>
+                <div class="grp-items grp-items--testo">
+                  <p class="lead">Nel 1925 due soci, Cocco e Dessì, aprono il loro locale nel centro storico di Oristano. Il nome è ancora il loro, e il ristorante è ancora qui, tra palazzi d'epoca e piazze.</p>
+                  <p>In cucina si lavorano prodotti di prima scelta e di stagione: il pesce, la carne, le paste della tradizione sarda come culurgiones, lisangias e fregola. Dal forno escono le pizze, dalle classiche a quelle con la bottarga.</p>
+                  <p>La sala è pensata per le cene in famiglia, le serate tra amici, le cene romantiche e i pranzi di lavoro.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <article class="sheet sheet--brigata" data-theme="lilla" data-chapter="storia" data-label="La brigata">
+            <h2 class="br-t">La brigata</h2>
+            <figure class="br-fig">
+              <img src="assets/img/sala.webp" width="314" height="209" loading="lazy" alt="La sala con i tavoli apparecchiati">
+            </figure>
+            <dl class="br-list">
+              <div><dt>Valentino Simbula</dt><dd>Chef</dd></div>
+              <div><dt>Stefano Aresu</dt><dd>Secondo chef</dd></div>
+              <div><dt>Maurizio Firinu</dt><dd>Pizzaiolo</dd></div>
+              <div><dt>Alessandro Scanu</dt><dd>Pizzaiolo</dd></div>
+            </dl>
+          </article>
+
+          <article class="sheet sheet--opener" id="cucina" data-theme="viola" data-chapter="cucina" data-label="La cucina">
+            <h2 class="op-w">Cucina</h2>
+            <figure class="op-fig op-fig--tondo">
+              <img src="assets/img/piatto.webp" width="314" height="209" loading="lazy" alt="Un piatto portato in sala da un cameriere">
+            </figure>
+            <div class="op-txt">
+              <p>Prodotti di prima scelta e di stagione: il pesce, la carne, le paste della tradizione sarda.</p>
+              <p class="op-note">Per allergie e intolleranze chiedete al personale prima di ordinare. Alcuni alimenti potrebbero essere congelati.</p>
+            </div>
+          </article>
+
+          <section class="flow sheet" data-theme="carta" data-chapter="cucina" data-label="La cucina" data-flow="menu">
+            <div class="pg-head"><span class="pg-lab">La cucina</span></div>
+            <div class="pg-body">
+        <div class="grp">
+          <h3 class="grp-t">Antipasti</h3>
+          <ul class="grp-items">
+            <li>Tentacoli di polpo croccanti con indivia riccia fritta, su vellutata di patate</li>
+            <li>Zuppetta di cozze e arselle servita con crostoni caserecci</li>
+            <li>Il misto mare</li>
+            <li>Crema calda di cozze al profumo di zafferano di San Gavino e pan tostato</li>
+            <li>Ceviche di spigola con patate americane, avocado e quinoa</li>
+            <li>Tartare di gambero, burrata, pomodorini confit e pistacchio</li>
+            <li>Capesante bardate con pancetta su crema di fagioli cannellini</li>
+            <li>La nostra insalata dei frutti del nostro mare in olio e limone</li>
+            <li>La nostra caprese di mozzarella di bufala su misticanza e aceto balsamico</li>
+            <li>Tagliere di salumi e formaggi</li>
+            <li>Tartare di filetto di manzo con salsa all'uovo, cracker dolce e nocciola tostata</li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Primi</h3>
+          <ul class="grp-items">
+            <li>Linguine di Gragnano ai frutti di mare</li>
+            <li>Paccheri di Gragnano, gamberi rossi, crema di zucchine e menta</li>
+            <li>Spaghettoni alle arselle</li>
+            <li>Fregola grossa al ragù di scorfano e sashimi di ricciola al lime</li>
+            <li>Fregola in rosso al ragù di gallinella e alberelli di broccoletti</li>
+            <li>Riso carnaroli al profumo di mare</li>
+            <li>Tortelli con cuore di astice e patate viola, la sua bisque e gocce di burrata</li>
+            <li>Cappellotti nero di seppia, ripieno seppia e patata, crema piselli, burrata, bottarga</li>
+            <li>Penne a candela con gamberi rossi, pomodorini e carciofi al salto</li>
+            <li>Culurgiones di patate, menta e pecorino al pomodoro fresco e basilico</li>
+            <li>Lisangias fatte in casa, mantecate al parmigiano e tartufo bianchetto di Laconi</li>
+            <li>Maltagliati con bocconcino di maialino profumati alla maggiorana, cardoncello e pomodorini confit</li>
+            <li>Crema di polenta taragna, dadolata di porcino e guanciale</li>
+            <li>Tagliolino di pasta fresca al tartufo mantecato al parmigiano</li>
+            <li>Ravioloni verdi con ripieno di broccoli su crema parmentier e salsiccia fresca croccante</li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Il mare</h3>
+          <ul class="grp-items">
+            <li>Il pescato locale <span class="dish-unit">all'etto</span></li>
+            <li>Scampi e gamberi locali <span class="dish-unit">all'etto</span></li>
+            <li>Astice locale <span class="dish-unit">all'etto</span></li>
+            <li>Aragosta locale <span class="dish-unit">all'etto</span></li>
+            <li>Filetto di spigola, crema allo zenzero, bietoline al salto, lenticchie al rosmarino</li>
+            <li>Rombo in guazzetto rosso, patate schiacciate e guanciale</li>
+            <li>Pezzo di tonno scottato su salsa soia e miele, burrata e porri fritti</li>
+            <li>Frittura mista di mare</li>
+            <li>Grigliata mista di pesce</li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">La carne</h3>
+          <ul class="grp-items">
+            <li>Pancia grossa di cavallo su fonduta di formaggio</li>
+            <li>Carré di agnello laccato alla senape e pistacchio, su crema di carciofi</li>
+            <li>Costata di manzo con tortino di patate</li>
+            <li>Filetto di manzo scaloppato con salsa al tartufo</li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Contorni</h3>
+          <ul class="grp-items">
+            <li>Patate chips</li>
+            <li>Patate al forno</li>
+            <li>Misticanza di verdure</li>
+            <li>Verdure al vapore</li>
+            <li>Verdure alla griglia</li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Dolci</h3>
+          <ul class="grp-items">
+            <li>Tortino al cioccolato caldo su morbida crema inglese con gelato mantecato</li>
+            <li>Sfogliatina con crema chantilly e piccoli frutti di bosco</li>
+            <li>Seadas con miele agli agrumi</li>
+            <li>Panna cotta al tè e caramello alla menta</li>
+            <li>Creme caramel all'arancia con croccante di nocciole e cioccolato</li>
+            <li>Coppa zabaione</li>
+            <li>Coppa cheesecake</li>
+            <li>Mousse vegana</li>
+          </ul>
+        </div>
+            </div>
+          </section>
+
+          <article class="sheet sheet--opener" id="pizze" data-theme="rosso" data-chapter="pizze" data-label="Le pizze">
+            <h2 class="op-w">Pizze</h2>
+            <figure class="op-fig op-fig--arco">
+              <img src="assets/img/forno.webp" width="314" height="209" loading="lazy" alt="L'apertura ad arco del forno, con le pizze in cottura">
+            </figure>
+            <div class="op-txt">
+              <p>Dal forno escono le pizze, dalle classiche a quelle con la bottarga.</p>
+            </div>
+          </article>
+
+          <section class="flow sheet" data-theme="zaff" data-chapter="pizze" data-label="Le pizze" data-flow="menu">
+            <div class="pg-head"><span class="pg-lab">Le pizze</span></div>
+            <div class="pg-body">
+        <div class="grp">
+          <h3 class="grp-t">Classiche</h3>
+          <ul class="grp-items grp-items--pizze">
+            <li><span class="pizza">Margherita</span> <span class="ingr">pomodoro, mozzarella</span></li>
+            <li><span class="pizza">Fior di latte</span> <span class="ingr">pomodoro, fior di latte</span></li>
+            <li><span class="pizza">Bufalina</span> <span class="ingr">pomodoro, mozzarella di bufala</span></li>
+            <li><span class="pizza">Marinara</span> <span class="ingr">pomodoro, aglio, olio</span></li>
+            <li><span class="pizza">Rustica</span> <span class="ingr">pomodoro, mozzarella, patate, pancetta, cipolla, rosmarino</span></li>
+            <li><span class="pizza">Napoletana</span> <span class="ingr">pomodoro, mozzarella, acciughe, capperi, origano</span></li>
+            <li><span class="pizza">Montiferru</span> <span class="ingr">pomodoro, mozzarella, salsiccia fresca, pecorino</span></li>
+            <li><span class="pizza">Del pastore</span> <span class="ingr">pomodoro, mozzarella, salame piccante, formaggio sardo</span></li>
+            <li><span class="pizza">Eleonora</span> <span class="ingr">mozzarella, pere, gorgonzola, noci</span></li>
+            <li><span class="pizza">Bruschetta</span> <span class="ingr">pomodoro, mozzarella, rucola, grana, bresaola</span></li>
+            <li><span class="pizza">Funghi freschi</span> <span class="ingr">pomodoro, mozzarella, funghi prataioli</span></li>
+            <li><span class="pizza">Sapori dell'orto</span> <span class="ingr">pomodoro, mozzarella, melanzane, zucchine, peperoni</span></li>
+            <li><span class="pizza">Ruchetta</span> <span class="ingr">pomodoro, mozzarella, rucola, grana</span></li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Originali</h3>
+          <ul class="grp-items grp-items--pizze">
+            <li><span class="pizza">Modesto</span> <span class="ingr">pomodoro, mozzarella, gorgonzola, funghi freschi, bottarga</span></li>
+            <li><span class="pizza">Nautilus</span> <span class="ingr">pomodoro, mozzarella, funghi, olive, cipolla, pesce spada affumicato</span></li>
+            <li><span class="pizza">Km 0</span> <span class="ingr">pomodoro, mozzarella, zucchine, caprino stagionato, pomodorini</span></li>
+            <li><span class="pizza">Sinis</span> <span class="ingr">pomodoro, mozzarella, patate, grana, bottarga, rosmarino</span></li>
+            <li><span class="pizza">Quadrifoglio</span> <span class="ingr">pomodoro, mozzarella, taleggio, melanzane, prosciutto crudo</span></li>
+            <li><span class="pizza">Sardegna</span> <span class="ingr">pomodoro, mozzarella, cardoncello, formaggio sardo, guanciale</span></li>
+            <li><span class="pizza">Regina</span> <span class="ingr">pomodoro, mozzarella, carciofi, pomodorini, grana, bottarga</span></li>
+            <li><span class="pizza">Ichnusa</span> <span class="ingr">pomodoro, mozzarella, cardi, pomodori freschi e secchi</span></li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Il mare e la pizza</h3>
+          <ul class="grp-items grp-items--pizze">
+            <li><span class="pizza">Cocco &amp; Dessì</span> <span class="ingr">pomodoro, mozzarella, frutti di mare, salmone affumicato, bottarga</span></li>
+            <li><span class="pizza">Frutti di mare</span> <span class="ingr">pomodoro, mozzarella, polpo, seppie, cozze, arselle, gamberi</span></li>
+            <li><span class="pizza">Dal golfo</span> <span class="ingr">pomodoro, mozzarella, rucola, gamberi, salmone affumicato</span></li>
+            <li><span class="pizza">Shardana</span> <span class="ingr">pomodoro, mozzarella, crema di bottarga, gamberi</span></li>
+            <li><span class="pizza">Brezza marina</span> <span class="ingr">pomodoro, mozzarella, salmone affumicato, gamberi, panna, pomodorini</span></li>
+          </ul>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Calzoni e focacce</h3>
+          <ul class="grp-items grp-items--pizze">
+            <li><span class="pizza">Calzone classico</span> <span class="ingr">pomodoro, mozzarella, prosciutto cotto, funghi trifolati</span></li>
+            <li><span class="pizza">Calzone Modesto</span> <span class="ingr">pomodoro, mozzarella, taleggio, fontina, grana, gorgonzola, prosciutto</span></li>
+            <li><span class="pizza">Calzone vegetariano</span> <span class="ingr">pomodoro, mozzarella, melanzane, zucchine, peperoni</span></li>
+            <li><span class="pizza">Calzone campagnolo</span> <span class="ingr">pomodoro, mozzarella, salame, ricotta</span></li>
+            <li><span class="pizza">Focaccia vegetariana</span> <span class="ingr">olio extravergine, sale, origano, melanzane, zucchine, peperoni</span></li>
+            <li><span class="pizza">Focaccia rugantina</span> <span class="ingr">olio extravergine, sale, origano, rucola, grana</span></li>
+            <li><span class="pizza">Focaccia carciofi e speck</span> <span class="ingr">olio extravergine, sale, origano, carciofi, speck</span></li>
+            <li><span class="pizza">Focaccia emiliana</span> <span class="ingr">olio extravergine, sale, origano, mortadella, burrata al pistacchio</span></li>
+          </ul>
+        </div>
+            </div>
+          </section>
+
+          <article class="sheet sheet--opener" id="vini" data-theme="lilla" data-chapter="vini" data-label="I vini">
+            <h2 class="op-w">Vini</h2>
+            <figure class="op-fig op-fig--lama">
+              <img src="assets/img/bar-960.webp" width="960" height="640" loading="lazy" alt="Il bancone del bar con le bottiglie illuminate sugli scaffali">
+            </figure>
+            <div class="op-txt">
+              <p>Una carta quasi tutta sarda: Cannonau, Carignano, Vermentino e Nieddera delle cantine dell'isola.</p>
+            </div>
+          </article>
+
+          <section class="flow sheet" data-theme="viola" data-chapter="vini" data-label="I vini" data-flow="vini">
+            <div class="pg-head"><span class="pg-lab">I vini</span></div>
+            <div class="pg-body">
+        <div class="grp">
+          <h3 class="grp-t">Rossi</h3>
+          <div class="grp-items grp-items--vini">
+            <div class="winery">
+              <h4>Cantina della Vernaccia <span>Donigala</span></h4>
+              <ul>
+              <li><b>Corash</b> Cannonau di Sardegna DOC Riserva</li>
+              <li><b>Maimone</b> Cannonau di Sardegna DOC</li>
+              <li><b>Monti Prama</b> Nieddera IGT Valle del Tirso</li>
+              <li><b>Tostoinu</b> Bovale IGT Isola dei Nuraghi</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Cantina Contini <span>Cabras</span></h4>
+              <ul>
+              <li><b>Maluentu</b> Nieddera IGT Valle del Tirso</li>
+              <li><b>Mamojada Rosso</b> Cannonau IGT Isola dei Nuraghi</li>
+              <li><b>Sartiglia</b> Cannonau di Sardegna DOC</li>
+              <li><b>Tonaghe</b> Cannonau di Sardegna DOC</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Su Entu <span>Sanluri</span></h4>
+              <ul>
+              <li><b>Su'diterra</b> IGT Isola dei Nuraghi</li>
+              <li><b>Su'nico</b> Bovale IGT Marmilla</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Cantina di Santadi <span>Santadi</span></h4>
+              <ul>
+              <li><b>Grotta Rossa</b> Carignano del Sulcis DOC</li>
+              <li><b>Rocca Rubia</b> Carignano del Sulcis DOC Riserva</li>
+              <li><b>Terre Brune</b> Carignano del Sulcis DOC Superiore</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Argiolas <span>Serdiana</span></h4>
+              <ul>
+              <li><b>Costera</b> Cannonau di Sardegna DOC</li>
+              <li><b>Perdera</b> Monica di Sardegna DOC</li>
+              <li><b>Turriga</b> IGT Isola dei Nuraghi Rosso</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Mesa <span>Sant'Anna Arresi</span></h4>
+              <ul>
+              <li><b>Buio</b> Carignano del Sulcis DOC</li>
+              <li><b>Buio Buio</b> Carignano del Sulcis DOC Riserva</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Surrau <span>Arzachena</span></h4>
+              <ul>
+              <li><b>Barriu</b> IGT Isola dei Nuraghi Rosso</li>
+              <li><b>Sincaru</b> Cannonau di Sardegna DOC</li>
+              <li><b>Surrau</b> IGT Isola dei Nuraghi Rosso</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Altre cantine</h4>
+              <ul>
+              <li><b>Cagnulari</b> Cherchi, Usini</li>
+              <li><b>Kiri</b> Cannonau di Sardegna DOC <i>Cantina del Vermentino, Monti</i></li>
+              <li><b>Capichera Lianti</b> Carignano IGT Isola dei Nuraghi <i>Ragnedda, Arzachena</i></li>
+              <li><b>Cagnulari</b> Alghero DOC <i>Santa Maria La Palma</i></li>
+              <li><b>Indolente</b> Cannonau di Sardegna DOC <i>Tenuta Asinara, Sorso</i></li>
+              <li><b>Nepente di Oliena</b> Cannonau di Sardegna DOC <i>Cantina Oliena</i></li>
+              <li><b>Mamuthone</b> Cannonau di Sardegna DOC <i>Giuseppe Sedilesu, Mamoiada</i></li>
+              <li><b>Filieri Rosso</b> Cannonau di Sardegna DOC <i>Cantina di Dorgali</i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Bianchi</h3>
+          <div class="grp-items grp-items--vini">
+            <div class="winery">
+              <h4>Cantina della Vernaccia <span>Oristano</span></h4>
+              <ul>
+              <li><b>Benas</b> Vermentino di Sardegna DOC</li>
+              <li><b>Is Arutas</b> Vermentino di Sardegna DOC</li>
+              <li><b>Terre Sinis</b> IGT Valle del Tirso Bianco</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Cantina Contini <span>Cabras</span></h4>
+              <ul>
+              <li><b>Karmis Cuvée</b> IGT Tharros Bianco</li>
+              <li><b>Mamaioa</b> Vermentino IGT Isola dei Nuraghi, biologico</li>
+              <li><b>Pariglia</b> Vermentino di Sardegna DOC</li>
+              <li><b>Tyrsos</b> Vermentino di Sardegna DOC</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Cantina del Vermentino <span>Monti</span></h4>
+              <ul>
+              <li><b>Aghiloja</b> Vermentino di Gallura DOCG Superiore</li>
+              <li><b>Arakena</b> Vermentino di Gallura DOCG Superiore</li>
+              <li><b>Funtanaliras Oro</b> Vermentino di Gallura DOCG</li>
+              <li><b>Balari</b> frizzante a fermentazione naturale</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Argiolas <span>Serdiana</span></h4>
+              <ul>
+              <li><b>Is Argiolas</b> Vermentino di Sardegna DOC</li>
+              <li><b>Costamolino</b> Vermentino di Sardegna DOC</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Pala <span>Serdiana</span></h4>
+              <ul>
+              <li><b>Stellato</b> Vermentino di Sardegna DOC</li>
+              <li><b>Tuvaoes</b> Vermentino di Sardegna DOC</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Surrau <span>Arzachena</span></h4>
+              <ul>
+              <li><b>Branu</b> Vermentino di Gallura DOCG</li>
+              <li><b>Sciala</b> Vermentino di Gallura DOCG Superiore</li>
+              </ul>
+            </div>
+            <div class="winery">
+              <h4>Altre cantine</h4>
+              <ul>
+              <li><b>Puisteris</b> Semidano di Mogoro DOC Superiore <i>Il Nuraghe, Mogoro</i></li>
+              <li><b>Su'Orma</b> Vermentino di Sardegna DOC <i>Su Entu</i></li>
+              <li><b>Canayli</b> Vermentino di Gallura DOCG Superiore <i>Cantina Gallura, Tempio Pausania</i></li>
+              <li><b>Ruinas</b> Vermentino IGT Colli del Limbara <i>Depperu, Luras</i></li>
+              <li><b>Capichera Vigna'ngena</b> Vermentino di Gallura DOCG <i>Ragnedda</i></li>
+              <li><b>Indolente</b> Vermentino di Sardegna DOC <i>Tenuta Asinara</i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="grp">
+          <h3 class="grp-t">Rosati</h3>
+          <div class="grp-items grp-items--vini">
+            <div class="winery">
+              <h4 class="sr-only">Rosati di diverse cantine</h4>
+              <ul>
+              <li><b>Seu</b> <i>Cantina della Vernaccia</i></li>
+              <li><b>Nieddera Rosé</b> <i>Cantina Contini</i></li>
+              <li><b>Filieri Rosato</b> <i>Cantina di Dorgali</i></li>
+              <li><b>Rosé di Alghero</b> <i>Sella &amp; Mosca</i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+              <div class="grp grp--nota">
+                <h3 class="grp-t">Chiedi in sala</h3>
+                <div class="grp-items grp-items--testo">
+                  <p>In carta ci sono anche vini da dessert, spumanti e Champagne, Vernaccia, vini nazionali e una selezione al bicchiere: chiedete in sala cosa c'è oggi.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="flow sheet" id="dove" data-theme="rosso" data-chapter="dove" data-label="Dove siamo" data-flow="dove">
+            <div class="pg-head"><span class="pg-lab">Dove siamo</span></div>
+            <div class="pg-body">
+              <div class="grp">
+                <h2 class="grp-t">Dove siamo</h2>
+                <div class="grp-items grp-items--testo">
+                  <address class="addr">Via Tirso 31<br>09170 Oristano</address>
+                  <p>Nel cuore del centro storico di Oristano, a pochi passi da piazza Roma, dalla Torre di Mariano, da via Dritta e da piazza Eleonora.</p>
+                  <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cocco%20%26%20Dess%C3%AC%2C%20Via%20Tirso%2031%2C%20Oristano" rel="noopener" target="_blank">Apri in Google Maps<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
+                </div>
+              </div>
+              <div class="grp">
+                <h3 class="grp-t">Prenotate</h3>
+                <div class="grp-items grp-items--testo">
+                  <p><a class="bigtel" href="tel:+390783252648"><span>+39</span> 0783 252648</a></p>
+                  <p>A pranzo e a cena, sette giorni su sette, dodici mesi l'anno.</p>
+                  <p>Per ogni altra richiesta: <a href="mailto:info@coccoedessi.it">info@coccoedessi.it</a></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="sheet sheet--retro" data-theme="viola" data-chapter="retro" data-page="retro" data-label="Retro">
+            <img class="rt-logo" src="assets/img/logo.webp" width="360" height="157" loading="lazy" alt="Cocco &amp; Dessì">
+            <p class="rt-addr">Ristorante e pizzeria<br>Via Tirso 31, 09170 Oristano (OR)</p>
+            <p class="rt-links"><a href="tel:+390783252648">0783 252648</a> <a href="mailto:info@coccoedessi.it">info@coccoedessi.it</a> <a href="https://www.facebook.com/pages/Cocco-E-Dessi-Oristano/180852011960058" rel="noopener" target="_blank">Facebook<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
+            <p class="rt-legal">Cocco &amp; Dessì S.r.l. · P.IVA IT01126930955 · REA OR 132475</p>
+            <p class="rt-mockly"><a href="https://mockly.it" rel="noopener">Bozza di sito proposta da Mockly</a></p>
+          </div>
+
+        </div>
+      </main>
+
+      <nav class="bar" aria-label="Capitoli e pagine">
+        <button class="bar-btn bar-prev" type="button" aria-label="Pagina precedente" hidden><i aria-hidden="true"></i></button>
+        <ul class="chips" id="chips">
+          <li><a href="#indice">Indice</a></li>
+          <li><a href="#storia">Storia</a></li>
+          <li><a href="#cucina">Cucina</a></li>
+          <li><a href="#pizze">Pizze</a></li>
+          <li><a href="#vini">Vini</a></li>
+          <li><a href="#dove">Dove</a></li>
+        </ul>
+        <button class="bar-btn bar-next" type="button" aria-label="Pagina successiva" hidden><i aria-hidden="true"></i></button>
+      </nav>
+      <p class="sr-only" id="live" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
